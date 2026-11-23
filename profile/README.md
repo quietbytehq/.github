@@ -16,9 +16,10 @@ We make desktop software for Linux and Windows that is free to use, share and bu
 - **[SkyPop](https://github.com/quietbytehq/skypop)**: a colourful Pang-inspired arcade game for Linux and Windows, built with Godot.
 - **[The Last Pocket](https://github.com/quietbytehq/the-last-pocket)**: an offline Linux pool and snooker game with local two-player matches, a 48-rival AI championship, and mouse, keyboard and gamepad controls.
 - **[Nudge](https://github.com/quietbytehq/nudge)**: a 3D arcade pinball game for Linux and Windows with three tables, Cosmic Drift, Paradise Bay and Alpenglow, and a [global top 100](https://nudge.quietbytehq.uk).
+- **[Dangal](https://github.com/quietbytehq/dangal)**: a 2D arcade fighting game set in Pakistan, with voice acting and ultra moves, for Linux and Windows.
 - **[Firebreak](https://github.com/quietbytehq/firebreak)**: an Operation Wolf-style gallery shooter set in a jungle river village, for Linux and Windows, on the [Snap Store](https://snapcraft.io/firebreak-game).
 - **[Darsgah](https://github.com/quietbytehq/darsgah)**: a low-bandwidth online classroom for schools, built on Jitsi (design stage).
 - **[Lobster Browser](https://github.com/quietbytehq/LoboBrowser)**: a fast, ad-free Firefox-based browser (first preview).
-- **[Teamux](https://github.com/quietbytehq/teamux)**: an unofficial Microsoft Teams desktop client for Linux with Wayland, PipeWire screen sharing, camera support and a video studio (early preview).
+- **[Teamux](https://github.com/quietbytehq/teamux)**: an unofficial Microsoft Teams desktop client for Linux and Windows with Wayland, PipeWire screen sharing, camera support, a video studio and an adaptive network guardian for weak links.
 
 More on the way. See everything at **[quietbytehq.uk](https://quietbytehq.uk)**.
