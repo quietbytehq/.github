@@ -21,5 +21,6 @@ We make desktop software for Linux and Windows that is free to use, share and bu
 - **[Darsgah](https://github.com/quietbytehq/darsgah)**: a low-bandwidth online classroom for schools, built on Jitsi (design stage).
 - **[Lobster Browser](https://github.com/quietbytehq/LoboBrowser)**: a fast, ad-free Firefox-based browser (first preview).
 - **[Teamux](https://github.com/quietbytehq/teamux)**: an unofficial Microsoft Teams desktop client for Linux and Windows with Wayland, PipeWire screen sharing, camera support, a video studio and an adaptive network guardian for weak links.
+- **[Ferry](https://github.com/quietbytehq/ferry)**: migrate virtual machines from VMware (even old ESX 3.x) to Proxmox VE or Hyper-V, with space and resource checks before the copy and SHA-256 verification after, for Linux and Windows, on the [Snap Store](https://snapcraft.io/ferry-v2v).
 
 More on the way. See everything at **[quietbytehq.uk](https://quietbytehq.uk)**.
